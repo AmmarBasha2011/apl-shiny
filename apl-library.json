@@ -3,7 +3,7 @@
  "package": "shiny",
  "version": "1.0.0",
  "title": "مكتبة shiny للغة APL",
- "description": "مكتبة shiny للغة APL. كلمات عربية للغة APL تلف حزمة shiny.",
+ "description": "بناء تطبيقات ويب تفاعلية بأسماء عربية: المدخلات والوحدات.",
  "entry": "shiny_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
